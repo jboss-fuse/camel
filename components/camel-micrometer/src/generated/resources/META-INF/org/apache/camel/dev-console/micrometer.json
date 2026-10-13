@@ -9,7 +9,7 @@
     "javaType": "org.apache.camel.component.micrometer.MicrometerConsole",
     "groupId": "org.apache.camel",
     "artifactId": "camel-micrometer",
-    "version": "4.22.1-SNAPSHOT"
+    "version": "4.22.1.redhat-00008"
   },
   "options": {
     "filter": {

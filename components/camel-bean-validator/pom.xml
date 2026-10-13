@@ -23,16 +23,13 @@
     <parent>
         <groupId>org.apache.camel</groupId>
         <artifactId>components</artifactId>
-        <version>4.22.1-SNAPSHOT</version>
+        <version>4.22.1.redhat-00008</version>
     </parent>
 
     <artifactId>camel-bean-validator</artifactId>
     <name>Camel :: Bean validator</name>
     <description>Camel bean validation support (JSR 303)</description>
     <packaging>jar</packaging>
-
-    <properties>
-    </properties>
 
     <dependencies>
 

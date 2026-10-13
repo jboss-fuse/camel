@@ -24,7 +24,7 @@
     <parent>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-jbang-parent</artifactId>
-        <version>4.22.1-SNAPSHOT</version>
+        <version>4.22.1.redhat-00008</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
 
@@ -305,71 +305,71 @@
                                 </goals>
                                 <configuration>
                                     <target>
-                                        <property name="examples.base" value="https://raw.githubusercontent.com/apache/camel-jbang-examples/main"/>
-                                        <property name="examples.dest" value="${project.basedir}/src/main/resources/examples"/>
+                                        <property name="examples.base" value="https://raw.githubusercontent.com/apache/camel-jbang-examples/main" />
+                                        <property name="examples.dest" value="${project.basedir}/src/main/resources/examples" />
                                         <!-- Catalog -->
-                                        <get dest="${examples.dest}/camel-jbang-example-catalog.json" src="${examples.base}/camel-jbang-example-catalog.json" usetimestamp="true"/>
+                                        <get dest="${examples.dest}/camel-jbang-example-catalog.json" src="${examples.base}/camel-jbang-example-catalog.json" usetimestamp="true" />
                                         <!-- Bundled examples -->
                                         <macrodef name="sync-example">
-                                            <attribute name="name"/>
-                                            <attribute name="file"/>
+                                            <attribute name="name" />
+                                            <attribute name="file" />
                                             <sequential>
-                                                <mkdir dir="${examples.dest}/@{name}"/>
-                                                <get dest="${examples.dest}/@{name}/@{file}" src="${examples.base}/@{name}/@{file}" usetimestamp="true"/>
+                                                <mkdir dir="${examples.dest}/@{name}" />
+                                                <get dest="${examples.dest}/@{name}/@{file}" src="${examples.base}/@{name}/@{file}" usetimestamp="true" />
                                             </sequential>
                                         </macrodef>
                                         <!-- beginner/camel-1-tribute -->
-                                        <sync-example file="README.md" name="beginner/camel-1-tribute"/>
-                                        <sync-example file="application.properties" name="beginner/camel-1-tribute"/>
-                                        <sync-example file="jms-to-file.camel.yaml" name="beginner/camel-1-tribute"/>
+                                        <sync-example file="README.md" name="beginner/camel-1-tribute" />
+                                        <sync-example file="application.properties" name="beginner/camel-1-tribute" />
+                                        <sync-example file="jms-to-file.camel.yaml" name="beginner/camel-1-tribute" />
                                         <!-- beginner/cron-log -->
-                                        <sync-example file="README.md" name="beginner/cron-log"/>
-                                        <sync-example file="application.properties" name="beginner/cron-log"/>
-                                        <sync-example file="cron-log.camel.yaml" name="beginner/cron-log"/>
+                                        <sync-example file="README.md" name="beginner/cron-log" />
+                                        <sync-example file="application.properties" name="beginner/cron-log" />
+                                        <sync-example file="cron-log.camel.yaml" name="beginner/cron-log" />
                                         <!-- beginner/rest-api -->
-                                        <sync-example file="README.md" name="beginner/rest-api"/>
-                                        <sync-example file="application.properties" name="beginner/rest-api"/>
-                                        <sync-example file="rest-api.camel.yaml" name="beginner/rest-api"/>
+                                        <sync-example file="README.md" name="beginner/rest-api" />
+                                        <sync-example file="application.properties" name="beginner/rest-api" />
+                                        <sync-example file="rest-api.camel.yaml" name="beginner/rest-api" />
                                         <!-- beginner/routes -->
-                                        <sync-example file="Greeter.java" name="beginner/routes"/>
-                                        <sync-example file="README.md" name="beginner/routes"/>
-                                        <sync-example file="application.properties" name="beginner/routes"/>
-                                        <sync-example file="beans.yaml" name="beginner/routes"/>
-                                        <sync-example file="routes.camel.yaml" name="beginner/routes"/>
+                                        <sync-example file="Greeter.java" name="beginner/routes" />
+                                        <sync-example file="README.md" name="beginner/routes" />
+                                        <sync-example file="application.properties" name="beginner/routes" />
+                                        <sync-example file="beans.yaml" name="beginner/routes" />
+                                        <sync-example file="routes.camel.yaml" name="beginner/routes" />
                                         <!-- beginner/timer-log -->
-                                        <sync-example file="README.md" name="beginner/timer-log"/>
-                                        <sync-example file="application.properties" name="beginner/timer-log"/>
-                                        <sync-example file="timer-log.camel.yaml" name="beginner/timer-log"/>
+                                        <sync-example file="README.md" name="beginner/timer-log" />
+                                        <sync-example file="application.properties" name="beginner/timer-log" />
+                                        <sync-example file="timer-log.camel.yaml" name="beginner/timer-log" />
                                         <!-- beginner/tui-hello-world -->
-                                        <sync-example file="README.md" name="beginner/tui-hello-world"/>
-                                        <sync-example file="tui-hello-world.yaml" name="beginner/tui-hello-world"/>
+                                        <sync-example file="README.md" name="beginner/tui-hello-world" />
+                                        <sync-example file="tui-hello-world.yaml" name="beginner/tui-hello-world" />
                                         <!-- database/sql -->
-                                        <sync-example file="README.md" name="database/sql"/>
-                                        <sync-example file="application.properties" name="database/sql"/>
-                                        <sync-example file="sql.camel.yaml" name="database/sql"/>
+                                        <sync-example file="README.md" name="database/sql" />
+                                        <sync-example file="application.properties" name="database/sql" />
+                                        <sync-example file="sql.camel.yaml" name="database/sql" />
                                         <!-- eip/circuit-breaker -->
-                                        <sync-example file="README.md" name="eip/circuit-breaker"/>
-                                        <sync-example file="route.camel.yaml" name="eip/circuit-breaker"/>
+                                        <sync-example file="README.md" name="eip/circuit-breaker" />
+                                        <sync-example file="route.camel.yaml" name="eip/circuit-breaker" />
                                         <!-- language/groovy -->
-                                        <sync-example file="README.md" name="language/groovy"/>
-                                        <sync-example file="application.properties" name="language/groovy"/>
-                                        <sync-example file="groovy.camel.yaml" name="language/groovy"/>
+                                        <sync-example file="README.md" name="language/groovy" />
+                                        <sync-example file="application.properties" name="language/groovy" />
+                                        <sync-example file="groovy.camel.yaml" name="language/groovy" />
                                         <!-- observability/memory-leak -->
-                                        <sync-example file="MemoryLeak.java" name="observability/memory-leak"/>
-                                        <sync-example file="README.md" name="observability/memory-leak"/>
+                                        <sync-example file="MemoryLeak.java" name="observability/memory-leak" />
+                                        <sync-example file="README.md" name="observability/memory-leak" />
                                         <!-- observability/message-size -->
-                                        <sync-example file="README.md" name="observability/message-size"/>
-                                        <sync-example file="orders.camel.yaml" name="observability/message-size"/>
+                                        <sync-example file="README.md" name="observability/message-size" />
+                                        <sync-example file="orders.camel.yaml" name="observability/message-size" />
                                         <!-- observability/route-topology -->
-                                        <sync-example file="README.md" name="observability/route-topology"/>
-                                        <sync-example file="application.properties" name="observability/route-topology"/>
-                                        <sync-example file="route-topology.camel.yaml" name="observability/route-topology"/>
+                                        <sync-example file="README.md" name="observability/route-topology" />
+                                        <sync-example file="application.properties" name="observability/route-topology" />
+                                        <sync-example file="route-topology.camel.yaml" name="observability/route-topology" />
                                         <!-- transformation/xslt -->
-                                        <sync-example file="README.md" name="transformation/xslt"/>
-                                        <sync-example file="consumer.camel.yaml" name="transformation/xslt"/>
-                                        <mkdir dir="${examples.dest}/transformation/xslt/input"/>
-                                        <sync-example file="input/account.xml" name="transformation/xslt"/>
-                                        <sync-example file="stylesheet.xsl" name="transformation/xslt"/>
+                                        <sync-example file="README.md" name="transformation/xslt" />
+                                        <sync-example file="consumer.camel.yaml" name="transformation/xslt" />
+                                        <mkdir dir="${examples.dest}/transformation/xslt/input" />
+                                        <sync-example file="input/account.xml" name="transformation/xslt" />
+                                        <sync-example file="stylesheet.xsl" name="transformation/xslt" />
                                     </target>
                                 </configuration>
                             </execution>

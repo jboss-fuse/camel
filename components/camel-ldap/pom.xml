@@ -23,16 +23,13 @@
     <parent>
         <groupId>org.apache.camel</groupId>
         <artifactId>components</artifactId>
-        <version>4.22.1-SNAPSHOT</version>
+        <version>4.22.1.redhat-00008</version>
     </parent>
 
     <artifactId>camel-ldap</artifactId>
     <packaging>jar</packaging>
     <name>Camel :: LDAP</name>
     <description>Camel LDAP support</description>
-
-    <properties>
-    </properties>
 
     <dependencies>
 

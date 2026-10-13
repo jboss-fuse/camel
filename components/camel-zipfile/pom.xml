@@ -23,16 +23,13 @@
     <parent>
         <groupId>org.apache.camel</groupId>
         <artifactId>components</artifactId>
-        <version>4.22.1-SNAPSHOT</version>
+        <version>4.22.1.redhat-00008</version>
     </parent>
 
     <artifactId>camel-zipfile</artifactId>
     <packaging>jar</packaging>
     <name>Camel :: Zip File</name>
     <description>Camel Zip file support</description>
-
-    <properties>
-    </properties>
 
     <dependencies>
         <dependency>

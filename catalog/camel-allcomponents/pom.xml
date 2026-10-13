@@ -23,7 +23,7 @@
     <parent>
         <groupId>org.apache.camel</groupId>
         <artifactId>catalog</artifactId>
-        <version>4.22.1-SNAPSHOT</version>
+        <version>4.22.1.redhat-00008</version>
     </parent>
 
     <artifactId>camel-allcomponents</artifactId>
@@ -37,17 +37,7 @@
     </properties>
 
     <repositories>
-        <repository>
-            <id>atlassian</id>
-            <url>https://packages.atlassian.com/maven-external/</url>
-            <name>atlassian external repo</name>
-            <snapshots>
-                <enabled>false</enabled>
-            </snapshots>
-            <releases>
-                <enabled>true</enabled>
-            </releases>
-        </repository>
+        
     </repositories>
 
     <dependencies>
@@ -55,7 +45,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-a2a</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -70,12 +60,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-ai-tool</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-amqp</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -115,12 +105,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-attachments</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-avro</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -150,7 +140,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-aws-common</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -165,7 +155,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-aws-secrets-manager</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -185,12 +175,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-aws2-cw</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-aws2-ddb</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -220,7 +210,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-aws2-kinesis</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -230,7 +220,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-aws2-lambda</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -260,7 +250,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-aws2-s3</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -275,12 +265,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-aws2-sns</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-aws2-sqs</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -315,7 +305,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-azure-common</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -330,7 +320,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-azure-eventhubs</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -345,7 +335,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-azure-key-vault</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -355,22 +345,22 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-azure-servicebus</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-azure-storage-blob</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-azure-storage-datalake</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-azure-storage-queue</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -385,22 +375,22 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-bean</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-bean-validator</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-beanio</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-bindy</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -425,7 +415,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-browse</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -440,7 +430,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-cassandraql</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -470,7 +460,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-cloudevents</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -495,7 +485,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-controlbus</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -510,17 +500,17 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-cron</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-crypto</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-crypto-pgp</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -535,47 +525,47 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-cxf-common</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-cxf-rest</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-cxf-soap</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-cxf-spring-common</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-cxf-spring-rest</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-cxf-spring-soap</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-cxf-spring-transport</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-cxf-transport</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-cyberark-vault</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -585,12 +575,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-dataformat</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-dataset</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -600,7 +590,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-dataweave</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -640,7 +630,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-debug</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -660,7 +650,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-diagram</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -670,7 +660,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-direct</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -695,7 +685,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-docling</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -725,12 +715,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-elasticsearch</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-elasticsearch-rest-client</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -750,22 +740,22 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-fhir</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-fhir-api</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-file</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-file-watch</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -775,7 +765,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-flink</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -800,7 +790,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-ftp</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -820,7 +810,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-google-bigquery</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -830,7 +820,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-google-common</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -855,12 +845,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-google-pubsub</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-google-secret-manager</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -895,7 +885,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-graphql</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -905,22 +895,22 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-groovy</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-grpc</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-gson</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-hashicorp-vault</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -935,22 +925,22 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-hl7</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-http</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-http-base</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-http-common</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1060,17 +1050,17 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-infinispan</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-infinispan-common</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-infinispan-embedded</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1100,42 +1090,42 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jackson</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jackson-avro</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jackson-protobuf</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jackson3</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jackson3-avro</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jackson3-protobuf</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jackson3xml</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jacksonxml</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1150,7 +1140,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jasypt</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1160,7 +1150,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jaxb</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1175,7 +1165,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jdbc</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1190,7 +1180,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jfr</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1205,12 +1195,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jira</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jms</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1230,17 +1220,17 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-joor</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jpa</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jq</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1250,7 +1240,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jslt</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1280,7 +1270,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jsonpath</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1290,12 +1280,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jt400</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-jta</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1305,12 +1295,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-kafka</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-kamelet</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1320,17 +1310,17 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-knative</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-knative-api</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-knative-http</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1340,12 +1330,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-kubernetes</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-kudu</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1400,12 +1390,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-language</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-ldap</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1420,12 +1410,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-log</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-lra</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1445,37 +1435,37 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-mail</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-mail-microsoft-oauth</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-mapstruct</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-master</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-mcp-server</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-mcp-server-api</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-mdc</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1485,32 +1475,32 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-micrometer</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-micrometer-observability</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-micrometer-prometheus</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-microprofile-config</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-microprofile-fault-tolerance</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-microprofile-health</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1520,7 +1510,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-milvus</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1530,27 +1520,27 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-mina-sftp</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-minio</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-mllp</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-mock</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-mongodb</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1570,12 +1560,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-mybatis</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-nats</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1585,12 +1575,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-netty</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-netty-http</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1605,7 +1595,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-observability-services</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1635,37 +1625,37 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-olingo4</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-olingo4-api</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-once</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-openai</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-openapi-java</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-openapi-validator</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-opensearch</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1675,7 +1665,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-opentelemetry</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1685,7 +1675,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-opentelemetry2</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1695,12 +1685,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-paho</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-paho-mqtt5</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1735,22 +1725,22 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-platform-http</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-platform-http-jolokia</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-platform-http-main</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-platform-http-vertx</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1790,12 +1780,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-qdrant</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-quartz</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1830,12 +1820,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-ref</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-resilience4j</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1845,17 +1835,17 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-resourceresolver-github</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-rest</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-rest-openapi</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1880,12 +1870,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-saga</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-salesforce</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1900,12 +1890,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-saxon</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-scheduler</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1915,7 +1905,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-seda</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1925,7 +1915,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-servlet</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1950,17 +1940,17 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-slack</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-smb</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-smooks</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1975,12 +1965,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-snmp</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-soap</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -1990,17 +1980,17 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-splunk</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-splunk-hec</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-spring</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -2025,7 +2015,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-spring-batch</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -2035,52 +2025,52 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-spring-jdbc</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-spring-ldap</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-spring-main</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-spring-rabbitmq</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-spring-redis</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-spring-security</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-spring-ws</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-spring-xml</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-sql</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-ssh</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -2110,7 +2100,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-stub</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -2135,12 +2125,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-telegram</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-telemetry</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -2155,12 +2145,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-test-junit5</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-test-junit6</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -2175,12 +2165,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-test-spring-junit5</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-test-spring-junit6</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -2205,12 +2195,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-timer</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-tracing</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -2225,12 +2215,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-undertow</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-undertow-spring-security</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -2240,12 +2230,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-validator</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-velocity</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -2255,17 +2245,17 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-vertx-common</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-vertx-http</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-vertx-websocket</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -2285,7 +2275,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-weaviate</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -2295,7 +2285,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-webhook</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -2320,7 +2310,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-xj</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -2335,17 +2325,17 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-xpath</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-xslt</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-xslt-saxon</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
@@ -2360,12 +2350,12 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-zip-deflater</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-zipfile</artifactId>
-            <version>${project.version}</version>
+            <version>4.22.1.redhat-00008</version>
         </dependency>
         <dependency>
             <groupId>org.apache.camel</groupId>

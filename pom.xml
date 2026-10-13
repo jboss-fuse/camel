@@ -23,12 +23,12 @@
     <parent>
         <groupId>org.apache</groupId>
         <artifactId>apache</artifactId>
-        <version>39</version>
+        <version>39.0.0.redhat-00001</version>
     </parent>
 
     <groupId>org.apache.camel</groupId>
     <artifactId>camel</artifactId>
-    <version>4.22.1-SNAPSHOT</version>
+    <version>4.22.1.redhat-00008</version>
     <packaging>pom</packaging>
 
     <name>Camel</name>
@@ -158,17 +158,7 @@
 
     <!-- Comment out the snapshot repositories as we don't need them now -->
     <repositories>
-        <repository>
-            <id>central</id>
-            <url>https://repo1.maven.org/maven2/</url>
-            <name>Maven Central</name>
-            <snapshots>
-                <enabled>false</enabled>
-            </snapshots>
-            <releases>
-                <enabled>true</enabled>
-            </releases>
-        </repository>
+        
     </repositories>
 
     <build>
@@ -1075,3 +1065,6 @@
         </profile>
     </profiles>
 </project>
+<!--
+Modified by POM Manipulation Extension for Maven 5.9 ( SHA: 9b5d8fa6d44e12bde86b5c7ce7ec658975c9ce3e )
+-->

@@ -24,7 +24,7 @@
     <parent>
         <groupId>org.apache.camel</groupId>
         <artifactId>camel-salesforce-parent</artifactId>
-        <version>4.22.1-SNAPSHOT</version>
+        <version>4.22.1.redhat-00008</version>
     </parent>
 
     <artifactId>camel-salesforce</artifactId>
@@ -292,7 +292,7 @@
                         <configuration>
                             <target>
                                 <replace dir="${project.basedir}/target/generated-sources/protobuf" token="@javax.annotation.Generated" value="@jakarta.annotation.Generated">
-                                    <include name="**/*.java"/>
+                                    <include name="**/*.java" />
                                 </replace>
                             </target>
                         </configuration>
