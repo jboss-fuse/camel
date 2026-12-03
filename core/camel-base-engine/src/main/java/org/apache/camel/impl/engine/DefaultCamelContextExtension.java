@@ -269,7 +269,9 @@ class DefaultCamelContextExtension implements ExtendedCamelContext {
 
     @Override
     public Endpoint getEndpoint(NormalizedEndpointUri uri) {
-        return camelContext.doGetEndpoint(uri.getUri(), null, true, false);
+        NormalizedUri nu = uri instanceof NormalizedUri n ? n : null;
+        boolean literal = nu != null && nu.isLiteralOptionBinding();
+        return camelContext.doGetEndpoint(uri.getUri(), null, true, false, literal);
     }
 
     @Override
@@ -279,12 +281,16 @@ class DefaultCamelContextExtension implements ExtendedCamelContext {
 
     @Override
     public Endpoint getPrototypeEndpoint(NormalizedEndpointUri uri) {
-        return camelContext.doGetEndpoint(uri.getUri(), null, true, true);
+        NormalizedUri nu = uri instanceof NormalizedUri n ? n : null;
+        boolean literal = nu != null && nu.isLiteralOptionBinding();
+        return camelContext.doGetEndpoint(uri.getUri(), null, true, true, literal);
     }
 
     @Override
     public Endpoint getEndpoint(NormalizedEndpointUri uri, Map<String, Object> parameters) {
-        return camelContext.doGetEndpoint(uri.getUri(), parameters, true, false);
+        NormalizedUri nu = uri instanceof NormalizedUri n ? n : null;
+        boolean literal = nu != null && nu.isLiteralOptionBinding();
+        return camelContext.doGetEndpoint(uri.getUri(), parameters, true, false, literal);
     }
 
     @Override
