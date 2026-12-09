@@ -325,12 +325,12 @@ public interface PlatformHttpEndpointBuilderFactory {
          * (camel-servlet, camel-jetty, camel-netty-http, camel-undertow)
          * already behave this way by default; this option brings platform-http
          * in line with them without changing its default behavior.
-         *
+         * 
          * The option is a: <code>boolean</code> type.
-         *
+         * 
          * Default: false
          * Group: consumer
-         *
+         * 
          * @param stripUriPrefix the value to set
          * @return the dsl builder
          */
@@ -352,12 +352,12 @@ public interface PlatformHttpEndpointBuilderFactory {
          * (camel-servlet, camel-jetty, camel-netty-http, camel-undertow)
          * already behave this way by default; this option brings platform-http
          * in line with them without changing its default behavior.
-         *
+         * 
          * The option will be converted to a <code>boolean</code> type.
-         *
+         * 
          * Default: false
          * Group: consumer
-         *
+         * 
          * @param stripUriPrefix the value to set
          * @return the dsl builder
          */
