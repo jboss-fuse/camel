@@ -3329,15 +3329,6 @@
                 <scope>test</scope>
             </dependency>
 
-            <!-- Keep transitive Artemis dependencies on the productized version. -->
-            <dependency>
-                <groupId>org.apache.artemis</groupId>
-                <artifactId>artemis-bom</artifactId>
-                <version>${activemq-artemis-version}</version>
-                <type>pom</type>
-                <scope>import</scope>
-            </dependency>
-
             <!-- Netty bom -->
             <dependency>
                 <groupId>io.netty</groupId>
