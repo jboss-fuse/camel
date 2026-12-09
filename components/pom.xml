@@ -33,6 +33,19 @@
     <name>Camel :: Components</name>
     <description>Camel Components</description>
 
+    <dependencyManagement>
+        <dependencies>
+            <!-- Align Artemis transitives pulled in by the community test infrastructure. -->
+            <dependency>
+                <groupId>org.apache.artemis</groupId>
+                <artifactId>artemis-bom</artifactId>
+                <version>${activemq-artemis-version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
     <modules>
         <!-- components used by camel-core -->
         <module>camel-bean</module>
