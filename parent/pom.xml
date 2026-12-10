@@ -88,7 +88,9 @@
         <azure-sdk-bom-version>1.3.3</azure-sdk-bom-version>
         <azure-storage-blob-changefeed-version>12.0.0-beta.34</azure-storage-blob-changefeed-version>
         <beanio-version>3.2.1</beanio-version>
-        <bouncycastle-version>1.85</bouncycastle-version>
+        <!-- Remove once JNATS brings Bouncy Castle LTS 2.73.14 or newer. -->
+        <bouncycastle-lts-version>2.73.14</bouncycastle-lts-version>
+        <bouncycastle-version>1.87</bouncycastle-version>
         <box-java-sdk-version>4.16.3</box-java-sdk-version>
         <braintree-gateway-version>3.48.0</braintree-gateway-version>
         <build-helper-maven-plugin-version>3.6.1</build-helper-maven-plugin-version>
@@ -287,7 +289,7 @@
         <jasypt-version>1.9.3</jasypt-version>
         <java-grok-version>0.1.9</java-grok-version>
         <java-util-version>4.93.0</java-util-version>
-        <jnats-version>2.25.1</jnats-version>
+        <jnats-version>2.25.3</jnats-version>
         <javacc-maven-plugin-version>3.2.0</javacc-maven-plugin-version>
         <javacrumbs-version>0.22</javacrumbs-version>
         <javaparser-version>3.13.10</javaparser-version>
