@@ -27,7 +27,7 @@
     </parent>
 
     <artifactId>camel-netty-http</artifactId>
-    <version>4.22.1.redhat-00008-hf-temporary-redhat-00001</version>
+    <version>4.22.1.redhat-00008-hf-redhat-00001</version>
     <packaging>jar</packaging>
     <name>Camel :: Netty HTTP</name>
     <description>Camel Netty HTTP support</description>

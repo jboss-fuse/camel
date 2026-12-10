@@ -12,7 +12,7 @@
     "metadata": { "protocol": "http" },
     "groupId": "org.apache.camel",
     "artifactId": "camel-netty-http",
-    "version": "4.22.1.redhat-00008-hf-temporary-redhat-00001",
+    "version": "4.22.1.redhat-00008-hf-redhat-00001",
     "scheme": "netty-http",
     "extendsScheme": "netty",
     "syntax": "netty-http:protocol:\/\/host:port\/path",
