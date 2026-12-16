@@ -185,7 +185,7 @@ class ExportCamelMain extends Export {
         return 0;
     }
 
-    private void createMavenPom(Path settings, Path profile, Path pom, Set<String> deps, String packageName) throws Exception {
+    void createMavenPom(Path settings, Path profile, Path pom, Set<String> deps, String packageName) throws Exception {
         String[] ids = gav.split(":");
 
         InputStream is = ExportCamelMain.class.getClassLoader().getResourceAsStream("templates/" + pomTemplateName);
@@ -205,6 +205,9 @@ class ExportCamelMain extends Export {
         context = context.replaceAll("\\{\\{ \\.Version }}", ids[2]);
         context = context.replaceAll("\\{\\{ \\.JavaVersion }}", javaVersion);
         context = context.replaceAll("\\{\\{ \\.CamelVersion }}", camelVersion);
+        // The Red Hat distribution uses community versions of these Maven plugins.
+        String camelMavenPluginVersion = camelVersion.replaceFirst("\\.(?:rhbac-)?redhat-[0-9]+$", "");
+        context = context.replace("{{ .CamelMavenPluginVersion }}", camelMavenPluginVersion);
         if (packageName != null) {
             context = context.replaceAll("\\{\\{ \\.MainClassname }}", packageName + "." + mainClassname);
         } else {
