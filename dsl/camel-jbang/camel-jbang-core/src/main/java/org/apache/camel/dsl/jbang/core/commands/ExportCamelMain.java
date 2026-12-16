@@ -199,7 +199,7 @@ class ExportCamelMain extends Export {
         return 0;
     }
 
-    private void createMavenPom(Path settings, Path profile, Path pom, Set<String> deps, String packageName) throws Exception {
+    void createMavenPom(Path settings, Path profile, Path pom, Set<String> deps, String packageName) throws Exception {
         String[] ids = gav.split(":");
 
         CamelCatalog catalog = new DefaultCamelCatalog();
@@ -221,6 +221,8 @@ class ExportCamelMain extends Export {
         model.put("Version", ids[2]);
         model.put("JavaVersion", javaVersion);
         model.put("CamelVersion", camelVersion);
+        // The Red Hat distribution uses community versions of these Maven plugins.
+        model.put("CamelMavenPluginVersion", camelVersion.replaceFirst("\\.(?:rhbac-)?redhat-[0-9]+$", ""));
         if (packageName != null) {
             model.put("MainClassname", packageName + "." + mainClassname);
         } else {
