@@ -163,7 +163,7 @@
             <plugin>
                 <groupId>org.apache.camel</groupId>
                 <artifactId>camel-maven-plugin</artifactId>
-                <version>[=CamelVersion]</version>
+                <version>[=CamelMavenPluginVersion]</version>
                 <configuration>
                     <mainClass>[=MainClassname]</mainClass>
                 </configuration>
@@ -179,7 +179,7 @@
             <plugin>
                 <groupId>org.apache.camel</groupId>
                 <artifactId>camel-repackager-maven-plugin</artifactId>
-                <version>[=CamelVersion]</version>
+                <version>[=CamelMavenPluginVersion]</version>
                 <executions>
                     <execution>
                         <id>repackage-executable</id>
